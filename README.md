@@ -1,4 +1,3 @@
-This is a professional `README.md` designed to showcase your **Full-Stack AI** skills on GitHub. It highlights both the visual Streamlit application and the conversational logic of the chatbot.
 
 ---
 
